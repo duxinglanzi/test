@@ -45,6 +45,10 @@ int main(void)
 	OLED_ShowHexNum(3,9,ArrayRead[2],2);
 	OLED_ShowHexNum(3,12,ArrayRead[3],2);
 
+
+
+	
+
 	while (1)
 	{
 		
