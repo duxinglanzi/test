@@ -47,8 +47,8 @@ int main(void)
 
 
 
-	
 
+//fjuqinf
 	while (1)
 	{
 		
